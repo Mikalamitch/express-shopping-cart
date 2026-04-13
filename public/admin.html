@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hair Products Store | Admin Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Hair Products Store</h1>
+
+  <button class="hamburger" id="menu-btn" aria-label="Open menu">☰</button>
+
+  <nav id="menu" class="menu">
+    <a href="home.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+    <a href="profile.html">Profile</a>
+    <a href="admin.html">Admin</a>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Admin Dashboard</h2> 
+    <span class="secure-note">Secure Page (Admin Only)</span>
+
+    <p class="small">
+      This page allows an admin to view products, inventory, prices, and users (demo).
+      Login with <b>admin</b> / <b>strator</b> to access.
+    </p>
+
+    <div id="admin-content">
+      <h3>Products (Inventory + Prices)</h3>
+      <div id="admin-products" class="grid"></div>
+
+      <h3 style="margin-top: 24px;">Users</h3>
+      <div id="admin-users" class="grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Contact us: hairproducts@email.com</p>
+  <p>&copy; 2026 Hair Products Store</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+<script src="script.js"></script>
+</html>
